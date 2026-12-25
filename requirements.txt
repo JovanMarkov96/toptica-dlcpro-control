@@ -1,0 +1,3 @@
+toptica-lasersdk>=2.0
+pyserial>=3.5
+PyQt5>=5.12

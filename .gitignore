@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Vendor manuals — copyrighted, anywhere in the repo
+*.pdf
+*.chm
+*.zip
+*.exe
+*.msi
+*.cab
+*.rar
+*.7z
+*.doc
+*.docx
+docs/vendor_manuals/*.txt
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Runtime logs — never committed (private session data)
+logs/
